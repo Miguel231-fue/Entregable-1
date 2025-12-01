@@ -39,6 +39,13 @@ body {
     box-shadow: 6px 6px 0 #ff1e00;
     transform: skew(-1deg);
 }
+.nota {
+    background: #222;
+    padding: 10px;
+    border-left: 4px solid #ff1e00;
+    margin-top: 10px;
+    font-style: italic;
+}
 
 .profile-pic {
     width: 250px;
